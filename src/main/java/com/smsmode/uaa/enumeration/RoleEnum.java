@@ -23,6 +23,7 @@ package com.smsmode.uaa.enumeration;
  */
 public enum RoleEnum {
 
+    ROOT,
     ADMINISTRATOR,
     ACCOUNTING,
     HOUSE_STAFF,

@@ -24,7 +24,7 @@ import java.util.Set;
 @Getter
 @Setter
 @Entity
-@Table(name = "X_USER")
+@Table(name = "N_USER")
 public class UserModel extends AbstractBaseModel {
     @Column(name = "FULLNAME")
     private String fullName;

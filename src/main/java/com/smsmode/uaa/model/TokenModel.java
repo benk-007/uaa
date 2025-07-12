@@ -23,7 +23,7 @@ import java.time.LocalDateTime;
 @Getter
 @Setter
 @Entity
-@Table(name = "X_TOKEN")
+@Table(name = "N_TOKEN")
 public class TokenModel extends AbstractBaseModel {
 
     @Column(name = "ENCRYPTED_VALUE", length = 500)

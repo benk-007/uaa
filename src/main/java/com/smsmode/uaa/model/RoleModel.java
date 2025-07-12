@@ -22,7 +22,7 @@ import org.springframework.security.core.GrantedAuthority;
 @Getter
 @Setter
 @Entity
-@Table(name = "X_ROLE")
+@Table(name = "N_ROLE")
 public class RoleModel extends AbstractBaseModel implements GrantedAuthority {
 
     @Column(name = "NAME", length = 90)
