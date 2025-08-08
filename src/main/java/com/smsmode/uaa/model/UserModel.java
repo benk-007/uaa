@@ -44,4 +44,7 @@ public class UserModel extends AbstractBaseModel {
             joinColumns = @JoinColumn(name = "USER_ID", referencedColumnName = "ID"),
             inverseJoinColumns = @JoinColumn(name = "ROLE_ID", referencedColumnName = "ID"))
     private Set<RoleModel> roles = new HashSet<>();
+
+    @Column(name = "PROPERTY_IDS")
+    private String propertyId;
 }

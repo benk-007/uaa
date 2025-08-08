@@ -119,6 +119,7 @@ public class JwtTokenProviderServiceImpl implements JwtTokenProviderService {
         claims.put(IDENTIFIER_KEY, login.getId());
         claims.put(AUTHORITIES_KEY, authorities);
         claims.put(USERNAME_KEY, username);
+        claims.put(PROPERTY_ID_KEY, login.getPropertyId());
 
 
         return Jwts.builder()
